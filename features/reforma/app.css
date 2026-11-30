@@ -99,4 +99,6 @@
 .rf-follow-stages{border:1px solid #e2e8f0;border-radius:7px;display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px;margin:0;min-width:0}.rf-follow-stages legend{padding:0 6px;font-weight:600}.rf .rf-follow-stages label{flex-direction:row;align-items:center;font-size:13px;cursor:pointer}.rf-follow-stages input{accent-color:#2962ff;width:17px;height:17px;flex-shrink:0}
 .rf-follow-summary{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;font-weight:600}.rf-follow-summary button{font-weight:400}.rf-follow-filters>.rf-note{font-size:12px;margin-bottom:0}
 .rf-follow-stages button{font-size:13px;padding:5px 9px}.rf-follow-stages button[aria-pressed="true"]{background:#edf3ff;border-color:#2962ff;color:#2962ff}
+.rf .rf-follow-row-alert,.rf .rf-follow-row-alert>td,.rf .rf-follow-row-alert>td:first-child{background:#fff1f2;color:#9f1239;border-color:#fecdd3}
+.rf .rf-follow-row-alert>td:first-child{box-shadow:inset 3px 0 #e11d48}.rf-follow-alerts{grid-column:2;font-size:12px;font-weight:600;line-height:1.4;margin-top:6px;color:#9f1239}
 @media(max-width:480px){.rf-follow-filters .rf-controls{grid-template-columns:minmax(0,1fr)}.rf-follow-stages{flex-direction:column}}

@@ -1,4 +1,4 @@
-const CACHE='bdflow-v5-2-5';
+const CACHE='bdflow-v5-2-6';
 self.addEventListener('install',event=>{self.skipWaiting();});
 self.addEventListener('activate',event=>{
   event.waitUntil(
