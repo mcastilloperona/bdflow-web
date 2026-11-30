@@ -102,5 +102,6 @@
 .rf .rf-follow-row-alert,.rf .rf-follow-row-alert>td,.rf .rf-follow-row-alert>td:first-child{background:#fff1f2;color:#9f1239;border-color:#fecdd3}
 .rf .rf-follow-row-alert>td:first-child{box-shadow:inset 3px 0 #e11d48}.rf-follow-alerts{grid-column:2;font-size:12px;font-weight:600;line-height:1.4;margin-top:6px;color:#9f1239}
 .rf-follow-actions{display:flex;flex-wrap:wrap;gap:8px}.rf-follow-table table{min-width:1440px}.rf-observation-text{white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:8px;max-height:190px;overflow:auto;grid-column:2}
+.rf-follow-won{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:10px;padding:14px 18px;margin:12px 0;color:#166534}.rf-follow-won strong{display:block;font-size:28px;margin-top:4px}.rf-follow-won small{display:block;margin-top:6px;font-size:12px;line-height:1.5}
 @media(max-width:820px){.rf-follow-table table{min-width:0}.rf-follow-table td>button{grid-column:2}}
 @media(max-width:480px){.rf-follow-filters .rf-controls{grid-template-columns:minmax(0,1fr)}.rf-follow-stages{flex-direction:column}}
